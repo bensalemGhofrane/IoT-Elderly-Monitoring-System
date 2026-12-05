@@ -37,3 +37,16 @@ Les mots de passe et les clés d'accès doivent être remplacés par des valeurs
 ## 6. Conclusion
 
 Le programme MicroPython assure la coordination entre les différents composants du système. Il permet à l'ESP32 de surveiller les données reçues, de les traiter et de déclencher les alertes nécessaires.
+
+## 7. Fichiers source du projet
+
+L'implémentation du système est organisée dans le dossier `src/` :
+
+- `main.py` : programme principal et gestion des capteurs.
+- `ssd1306.py` : gestion de l'écran OLED.
+- `umail.py` : gestion de l'envoi des e-mails.
+- `diagram.json` : configuration du circuit de simulation Wokwi.
+
+[Accéder au dossier source](../src/)
+
+**Remarque :** Les identifiants Wi-Fi et e-mail doivent être configurés avant l'exécution du programme. Les mots de passe personnels ne doivent jamais être publiés sur GitHub.
