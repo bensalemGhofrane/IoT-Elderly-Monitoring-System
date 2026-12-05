@@ -49,7 +49,7 @@ Lorsqu'une anomalie est détectée, le système déclenche une alerte et peut en
 
 ### Simulation Wokwi
 
-![Simulation Wokwi](images/simulation-wokwi.png)
+🎥 [Voir la vidéo de simulation](videos/simulation-wokwi.mp4)
 
 ### Alertes et historique
 
