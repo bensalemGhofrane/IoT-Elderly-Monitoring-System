@@ -1,43 +1,39 @@
-
 # 06 – Programmation avec MicroPython
 
 ## 1. Introduction
 
-Le système est programmé en MicroPython, un langage adapté au développement sur microcontrôleurs.
+La programmation du système est réalisée avec **MicroPython**, un langage adapté aux cartes électroniques comme l'ESP32.
 
-Le programme est exécuté sur la carte ESP32 et assure la coordination des différents composants.
+Le programme permet de récupérer les informations provenant des capteurs, de les traiter et de déclencher une alerte lorsque certaines valeurs dépassent les seuils définis.
 
-## 2. Initialisation
+## 2. Organisation du programme
 
-Au démarrage, le programme effectue les opérations suivantes :
-- Initialisation des broches GPIO.
-- Configuration des capteurs.
-- Initialisation de l'écran OLED.
-- Configuration du buzzer.
-- Préparation des variables nécessaires au fonctionnement.
+Le programme présenté dans le projet repose sur plusieurs parties :
 
-## 3. Acquisition des données
+- **Importation des bibliothèques :** préparation des bibliothèques nécessaires au fonctionnement des composants.
+- **Configuration Wi-Fi et e-mail :** préparation de la connexion réseau et du mécanisme d'envoi des alertes.
+- **Fonctions de contrôle et d'affichage :** gestion des composants et affichage des informations.
+- **Initialisation des composants :** préparation des capteurs et des autres éléments du système.
+- **Surveillance continue :** lecture et traitement des données pour détecter les situations nécessitant une alerte.
 
-Le programme récupère périodiquement les mesures des capteurs :
-- Distance mesurée par le capteur ultrasonique.
-- Température mesurée par le DHT22.
-- Humidité mesurée par le DHT22.
+## 3. Traitement des données
 
-## 4. Traitement des données
+L'ESP32 récupère les données des capteurs connectés. Le programme traite ensuite ces informations et les compare aux seuils prédéfinis.
 
-Les données collectées sont traitées par l'ESP32 afin de vérifier les conditions définies dans le programme.
+Cette étape permet d'identifier les situations anormales et de déclencher le mécanisme d'alerte prévu dans le système.
 
-Le résultat du traitement permet de mettre à jour les informations affichées et de gérer les alertes.
+## 4. Envoi des alertes
 
-## 5. Boucle principale
+Lorsque le programme détecte une valeur dépassant un seuil défini, le système déclenche une alerte.
 
-Le programme exécute une boucle de surveillance qui assure :
-1. La lecture des capteurs.
-2. Le traitement des mesures.
-3. L'actualisation de l'écran OLED.
-4. La vérification des conditions d'alerte.
-5. Le contrôle du buzzer.
+Le projet prévoit notamment l'envoi d'un e-mail aux proches ou aux personnes responsables afin de les informer de la situation.
+
+## 5. Sécurité de la configuration
+
+Les informations confidentielles utilisées pour la connexion Wi-Fi et l'envoi des e-mails ne doivent pas être publiées dans le dépôt GitHub.
+
+Les mots de passe et les clés d'accès doivent être remplacés par des valeurs fictives dans les exemples de code.
 
 ## 6. Conclusion
 
-MicroPython permet de gérer les différents composants et de coordonner les fonctions principales du système IoT.
+Le programme MicroPython assure la coordination entre les différents composants du système. Il permet à l'ESP32 de surveiller les données reçues, de les traiter et de déclencher les alertes nécessaires.
