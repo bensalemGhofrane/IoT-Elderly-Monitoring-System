@@ -1,35 +1,44 @@
 
-# 03 – Configuration de l'ESP32
+# 03 – Matériel utilisé
 
 ## 1. Introduction
 
-La carte ESP32 constitue l'unité centrale du système de détection et de prévention des chutes. Elle assure la communication avec les capteurs et les dispositifs de sortie.
+La réalisation de la station de surveillance repose sur une carte ESP32 et plusieurs composants électroniques permettant de collecter des données, de surveiller l'environnement et de signaler les situations anormales.
 
-## 2. Présentation de l'ESP32
+## 2. Carte ESP32
 
-L'ESP32 est une carte de développement équipée de plusieurs interfaces d'entrée et de sortie permettant de connecter différents composants électroniques.
+L'ESP32 constitue l'unité centrale du système. Elle assure la communication avec les capteurs, le traitement des données et le contrôle des dispositifs de sortie.
 
-Dans ce projet, elle est utilisée pour :
-- Collecter les données des capteurs.
-- Traiter les informations reçues.
-- Contrôler l'écran OLED.
-- Commander le buzzer.
-- Exécuter le programme principal du système.
+## 3. Capteurs
 
-## 3. Environnement de programmation
+### 3.1 Capteur DHT22
 
-Le projet utilise **MicroPython**, une implémentation de Python adaptée aux microcontrôleurs.
+Le DHT22 permet de mesurer :
+- La température ambiante.
+- Le taux d'humidité.
 
-La programmation et les tests sont réalisés dans l'environnement de simulation **Wokwi**.
+### 3.2 Capteur de gaz
 
-## 4. Configuration générale
+Le capteur de gaz permet de surveiller la concentration de gaz dans l'air afin de détecter un éventuel niveau anormal.
 
-La configuration comprend :
-- La sélection de la carte ESP32.
-- La préparation de l'environnement MicroPython.
-- La connexion des différents composants.
-- La préparation du programme principal.
+### 3.3 Capteur PIR
+
+Le capteur PIR permet de détecter les mouvements. Ses informations sont utilisées pour surveiller l'activité et identifier les périodes d'absence prolongée de mouvement.
+
+## 4. Dispositifs de sortie
+
+### 4.1 Écran OLED
+
+Il permet d'afficher les informations et les mesures collectées par le système.
+
+### 4.2 LED
+
+Elle assure une signalisation visuelle lors du fonctionnement du système et des alertes.
+
+### 4.3 Buzzer
+
+Il permet de produire un signal sonore lorsqu'une situation nécessitant une alerte est détectée.
 
 ## 5. Conclusion
 
-La configuration de l'ESP32 constitue une étape essentielle pour assurer le fonctionnement coordonné des différents composants du système.
+L'association de ces composants permet à l'ESP32 de collecter les données environnementales, de surveiller les mouvements et de signaler les anomalies détectées.
