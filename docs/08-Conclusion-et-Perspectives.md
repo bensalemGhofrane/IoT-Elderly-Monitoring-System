@@ -1,33 +1,24 @@
-
 # 08 – Conclusion générale et perspectives
 
 ## 1. Conclusion générale
 
-Le projet intitulé « Système intelligent de détection et de prévention des chutes pour personnes âgées » consiste à concevoir une solution IoT basée sur une carte ESP32 et différents composants électroniques.
+Le projet intitulé « Station de surveillance pour les personnes âgées » consiste à concevoir une solution basée sur l'ESP32 et MicroPython afin de contribuer à la surveillance des personnes âgées vivant seules.
 
-L'utilisation de MicroPython et de la plateforme Wokwi permet de développer et de simuler les différentes fonctionnalités du système.
+Grâce à l'intégration de plusieurs capteurs, le système permet de surveiller certains paramètres de l'environnement et de détecter des situations anormales.
 
-Ce projet met en œuvre plusieurs notions liées à l'Internet des objets, aux systèmes embarqués, à l'acquisition des données et à la gestion des alertes.
+Le traitement des données par l'ESP32 permet de déclencher des alertes lorsque les valeurs dépassent les seuils prédéfinis. L'envoi d'e-mails permet également d'informer les proches ou les personnes responsables.
 
-## 2. Compétences développées
+Ce projet nous a permis de mettre en pratique nos connaissances en programmation MicroPython, systèmes embarqués et Internet des objets (IoT).
 
-- Programmation embarquée avec MicroPython.
-- Utilisation de la carte ESP32.
-- Intégration de capteurs électroniques.
-- Acquisition et traitement des données.
-- Gestion des dispositifs d'affichage et d'alerte.
-- Simulation de systèmes IoT avec Wokwi.
+## 2. Perspectives d'amélioration
 
-## 3. Perspectives d'amélioration
+Plusieurs améliorations peuvent être envisagées pour enrichir cette solution :
 
-Plusieurs améliorations peuvent être envisagées :
+- **Ajout de nouveaux capteurs :** intégrer d'autres capteurs pour améliorer la surveillance de l'environnement.
+- **Développement d'une application mobile :** permettre aux proches de consulter les informations à distance.
+- **Ajout des notifications SMS :** diversifier les moyens de transmission des alertes.
+- **Intégration de l'intelligence artificielle :** analyser les habitudes et les données collectées afin d'améliorer la détection des situations inhabituelles.
 
-- Ajouter un capteur dédié à la détection des mouvements.
-- Intégrer un module de communication pour transmettre les alertes à distance.
-- Développer une application de suivi.
-- Ajouter un système de notification à destination des proches.
-- Tester la solution sur une plateforme matérielle réelle.
+## 3. Conclusion finale
 
-## 4. Conclusion
-
-Ce projet constitue une application pratique de l'IoT dans le domaine de la surveillance et de l'assistance aux personnes âgées.
+Cette station de surveillance représente une première approche d'une solution IoT destinée à améliorer le suivi des personnes âgées vivant seules. Elle peut évoluer vers un système plus complet, intelligent et adapté aux besoins de ses utilisateurs.
