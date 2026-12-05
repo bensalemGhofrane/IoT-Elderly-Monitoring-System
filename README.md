@@ -100,6 +100,18 @@ IoT-Elderly-Monitoring-System/
 - Développer une application mobile.
 - Intégrer les alertes par SMS et notifications.
 - Utiliser l'intelligence artificielle pour analyser les habitudes.
+## 💻 Code source
+
+Le dossier `src/` contient les fichiers nécessaires au fonctionnement et à la simulation du système.
+
+| Fichier | Description |
+|---|---|
+| `main.py` | Programme principal développé en MicroPython |
+| `ssd1306.py` | Bibliothèque de gestion de l'écran OLED |
+| `umail.py` | Bibliothèque d'envoi des e-mails |
+| `diagram.json` | Configuration du circuit électronique sur Wokwi |
+
+[Consulter le code source](src/)
 
 ## 👩‍💻 Réalisation
 
