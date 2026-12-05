@@ -115,4 +115,4 @@ Le dossier `src/` contient les fichiers nécessaires au fonctionnement et à la 
 
 ## 👩‍💻 Réalisation
 
-Projet réalisé par **Ghofrane Ben Salem** et **Molka Hdhili** dans le cadre de la matière MicroPython à la Faculté des Sciences de Sfax (FSS).
+Projet réalisé par **Ghofrane Ben Salem** dans le cadre de la matière MicroPython à la Faculté des Sciences de Sfax (FSS).
