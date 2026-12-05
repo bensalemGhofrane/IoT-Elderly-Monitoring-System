@@ -1,26 +1,50 @@
 
 # 01 – Introduction
 
-## Présentation du projet
+## 1. Présentation du projet
 
-Ce projet consiste à concevoir un système intelligent basé sur l'Internet des objets (IoT), destiné à détecter et prévenir les situations de chute chez les personnes âgées.
+Le projet intitulé « Station de surveillance pour les personnes âgées » consiste à développer une solution intelligente basée sur l'Internet des objets (IoT), permettant d'assurer la surveillance à distance des personnes âgées vivant seules.
 
-La solution repose sur une carte ESP32, des capteurs et des dispositifs d'alerte permettant de surveiller certaines conditions et de signaler les situations nécessitant une attention particulière.
+Cette solution repose sur une carte ESP32 programmée en MicroPython et équipée de plusieurs capteurs permettant de surveiller l'environnement et de détecter certaines situations dangereuses.
 
-## Objectifs
+Le système permet notamment de surveiller la température, l'humidité, la concentration de gaz et les mouvements, tout en assurant l'envoi d'alertes par e-mail en cas d'anomalie.
 
-- Surveiller l'environnement à l'aide de capteurs.
-- Détecter certaines situations anormales.
-- Déclencher une alerte sonore.
-- Afficher les informations sur un écran OLED.
-- Simuler le fonctionnement du système avec Wokwi.
+## 2. Problématique
 
-## Technologies utilisées
+Avec le vieillissement de la population, de nombreuses personnes âgées vivent seules et peuvent être exposées à différents risques liés à leur santé et à leur sécurité.
+
+L'absence de surveillance peut retarder la détection de situations dangereuses, notamment les variations anormales de température, les fuites de gaz ou l'absence prolongée de mouvement.
+
+Il devient donc important de disposer d'un système capable de surveiller l'environnement et de transmettre rapidement des alertes aux proches.
+
+## 3. Objectifs du projet
+
+Les principaux objectifs sont :
+
+- Assurer la surveillance à distance d'une personne âgée.
+- Surveiller les conditions environnementales.
+- Détecter les situations anormales liées à la température et au niveau de gaz.
+- Détecter les périodes d'absence prolongée de mouvement.
+- Envoyer automatiquement des alertes par e-mail aux proches.
+- Permettre le suivi des mesures collectées.
+
+## 4. Technologies utilisées
 
 - ESP32
 - MicroPython
 - Wokwi
-- Capteur ultrasonique
 - DHT22
+- Capteur de gaz
+- Capteur de mouvement PIR
 - Écran OLED
+- LED
 - Buzzer
+- Communication Wi-Fi et e-mail
+
+## 5. Organisation du projet
+
+La réalisation du projet comprend plusieurs étapes : l'identification du matériel, la conception du schéma de câblage, la programmation de l'ESP32 avec MicroPython, l'intégration des capteurs et la simulation du système avec Wokwi.
+
+## 6. Conclusion
+
+Cette station de surveillance vise à améliorer le suivi des conditions de vie des personnes âgées grâce à une solution IoT capable de détecter certaines anomalies et de transmettre des notifications aux proches.
