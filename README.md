@@ -1,79 +1,106 @@
+# 🏡 Station de surveillance pour les personnes âgées
 
-# Système IoT intelligent de détection et de prévention des chutes
+## 📌 Présentation du projet
 
-## Présentation du projet
+Ce projet consiste à développer une station de surveillance intelligente destinée aux personnes âgées vivant seules.
 
-Ce projet consiste à concevoir un système intelligent basé sur l'Internet des objets (IoT), destiné à contribuer à la surveillance et à la prévention des situations de chute chez les personnes âgées.
+Basée sur une carte **ESP32** et le langage **MicroPython**, cette solution permet de surveiller différents paramètres de l'environnement et de détecter certaines situations anormales.
 
-La solution repose sur une carte ESP32 programmée en MicroPython, associée à différents capteurs et dispositifs d'affichage et d'alerte.
+Le système peut déclencher des alertes par e-mail afin d'informer les proches ou les personnes responsables.
 
-## Objectifs
+## 🎯 Objectifs
 
-- Collecter des données à partir de différents capteurs.
-- Surveiller certaines conditions environnementales.
-- Traiter les données avec une carte ESP32.
-- Afficher les informations sur un écran OLED.
-- Signaler les situations nécessitant une attention particulière à l'aide d'un buzzer.
-- Simuler le fonctionnement du système avec Wokwi.
+- Assurer la surveillance à distance d'une personne âgée.
+- Surveiller les paramètres de l'environnement.
+- Détecter les situations anormales.
+- Envoyer automatiquement des alertes par e-mail.
 
-## Technologies et composants
+## 🛠️ Technologies et matériel utilisés
 
 - ESP32
 - MicroPython
 - Wokwi
-- Capteur ultrasonique
-- DHT22
+- Capteur DHT22
+- Capteur de gaz
+- Capteur de mouvement PIR
 - Écran OLED
+- LED
 - Buzzer
 
-## Architecture du système
+## 🏗️ Architecture et fonctionnement
 
-Le système repose sur une architecture centralisée autour de l'ESP32.
+L'ESP32 récupère les informations provenant des capteurs. Le programme MicroPython traite les données et les compare aux seuils prédéfinis.
 
-Les capteurs transmettent leurs mesures à la carte, qui assure le traitement des données, l'affichage des informations et la gestion des alertes.
+Lorsqu'une anomalie est détectée, le système déclenche une alerte et peut envoyer un e-mail aux personnes concernées.
 
-## Structure du dépôt
+## 📷 Aperçu du projet
+
+### Matériel utilisé
+
+![Matériel utilisé](images/materiel-utilise.png)
+
+### Schéma de câblage
+
+![Schéma de câblage](images/schema-cablage.png)
+
+### Fonctionnement général
+
+![Fonctionnement du système](images/fonctionnement-systeme.png)
+
+### Simulation Wokwi
+
+![Simulation Wokwi](images/simulation-wokwi.png)
+
+### Alertes et historique
+
+![Alertes et historique](images/alertes-et-historique.png)
+
+## 📂 Structure du repository
 
 ```text
-IoT-Fall-Detection-System/
+IoT-Elderly-Monitoring-System/
 │
 ├── docs/
 │   ├── 01-Introduction.md
 │   ├── 02-Architecture-Systeme.md
-│   ├── 03-Configuration-ESP32.md
-│   ├── 04-Integration-Capteurs.md
-│   ├── 05-Systeme-Alerte.md
+│   ├── 03-Materiel-Utilise.md
+│   ├── 04-Schema-de-Cablage.md
+│   ├── 05-Fonctionnement.md
 │   ├── 06-Programmation-MicroPython.md
 │   ├── 07-Tests-et-Simulation.md
 │   └── 08-Conclusion-et-Perspectives.md
 │
-└── README.md
+├── images/
+│   ├── materiel-utilise.png
+│   ├── schema-cablage.png
+│   ├── fonctionnement-systeme.png
+│   ├── simulation-wokwi.png
+│   └── alertes-et-historique.png
+│
+├── README.md
+└── .gitignore
 ```
 
-## Documentation
+## 📚 Documentation
 
-1. [Introduction](docs/01-Introduction.md)
-2. [Architecture du système](docs/02-Architecture-Systeme.md)
-3. [Configuration de l'ESP32](docs/03-Configuration-ESP32.md)
-4. [Intégration des capteurs](docs/04-Integration-Capteurs.md)
-5. [Système d'affichage et d'alerte](docs/05-Systeme-Alerte.md)
-6. [Programmation MicroPython](docs/06-Programmation-MicroPython.md)
-7. [Tests et simulation](docs/07-Tests-et-Simulation.md)
-8. [Conclusion et perspectives](docs/08-Conclusion-et-Perspectives.md)
+| Fichier | Description |
+|---|---|
+| [Introduction](docs/01-Introduction.md) | Présentation et objectifs |
+| [Architecture](docs/02-Architecture-Systeme.md) | Architecture du système |
+| [Matériel utilisé](docs/03-Materiel-Utilise.md) | Composants électroniques |
+| [Schéma de câblage](docs/04-Schema-de-Cablage.md) | Connexions des composants |
+| [Fonctionnement](docs/05-Fonctionnement.md) | Logique de fonctionnement |
+| [Programmation](docs/06-Programmation-MicroPython.md) | Développement MicroPython |
+| [Tests et simulation](docs/07-Tests-et-Simulation.md) | Simulation Wokwi |
+| [Conclusion](docs/08-Conclusion-et-Perspectives.md) | Bilan et améliorations |
 
-## Environnement de simulation
+## 🚀 Perspectives
 
-Le projet utilise Wokwi pour la conception et la simulation du circuit électronique et le test du programme MicroPython.
+- Ajouter de nouveaux capteurs.
+- Développer une application mobile.
+- Intégrer les alertes par SMS et notifications.
+- Utiliser l'intelligence artificielle pour analyser les habitudes.
 
-## Compétences développées
+## 👩‍💻 Réalisation
 
-- Systèmes embarqués et IoT.
-- Programmation MicroPython.
-- Intégration de capteurs.
-- Acquisition et traitement des données.
-- Gestion des alertes.
-- Simulation électronique avec Wokwi.
-
-## Contexte académique
-
-Projet académique réalisé dans le cadre du parcours universitaire en informatique et systèmes intelligents.
+Projet réalisé par **Ghofrane Ben Salem** et **Molka Hdhili** dans le cadre de la matière MicroPython à la Faculté des Sciences de Sfax (FSS).
