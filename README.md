@@ -58,7 +58,15 @@ Lorsqu'une anomalie est détectée, le système déclenche une alerte et peut en
 ## 📂 Structure du repository
 
 ```text
+
 IoT-Elderly-Monitoring-System/
+│
+├── src/
+│   ├── main.py
+│   ├── ssd1306.py
+│   ├── umail.py
+│   ├── diagram.json
+│   └── README.md
 │
 ├── docs/
 │   ├── 01-Introduction.md
@@ -71,12 +79,7 @@ IoT-Elderly-Monitoring-System/
 │   └── 08-Conclusion-et-Perspectives.md
 │
 ├── images/
-│   ├── materiel-utilise.png
-│   ├── schema-cablage.png
-│   ├── fonctionnement-systeme.png
-│   ├── simulation-wokwi.png
-│   └── alertes-et-historique.png
-│
+├── videos/
 ├── README.md
 └── .gitignore
 ```
